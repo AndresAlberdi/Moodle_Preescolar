@@ -43,6 +43,6 @@ R-G1 (equipo núcleo pequeño), R-G3 (integraciones vía módulos propios), R-G4
 
 ## 4. Pendiente (no forma parte de este ADR)
 
-- **ADR-003 / arquitectura Gibbon detallada:** despliegue en OCI A1, versión de PHP y MariaDB, módulos propios (QR, webhooks, portafolio), integración con ManejoQRSimple, NovuChat, seguridad y FinOps, respaldos y monitoreo.
-- **Prueba de concepto de Gibbon** (2 semanas, escenarios y criterios del ANL-001 §1.10, ahora solo con Gibbon).
+- **[ADR-003](ADR-003-arquitectura-gibbon.md) / arquitectura Gibbon detallada** (propuesto 2026-12-14): despliegue en OCI A1, versión de PHP y MariaDB, módulos propios (QR, webhooks, portafolio), integración con ManejoQRSimple, NovuChat, seguridad y FinOps, respaldos y monitoreo.
+- **[PoC-001](../planes/PoC-001-gibbon-2-semanas.md): prueba de concepto de Gibbon** (2 semanas, escenarios y criterios del ANL-001 §1.10, ahora solo con Gibbon).
 - **Guía 02:** puesta en marcha de Gibbon para CEAMI.
