@@ -2,10 +2,10 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Borrador para decisión de Andres |
+| Estado | **Resuelto** (2026-12-13): se adopta Gibbon como núcleo, sin Moodle en la primera etapa. Ver [ADR-002](../arquitectura/ADR-002-nucleo-gibbon.md) |
 | Fecha | 2026-12-11 |
 | Cliente piloto | CEAMI (nivel inicial, Bolivia) |
-| Relacionados | [ADR-001](../arquitectura/ADR-001-implementacion-menor-costo.md) (PR #1), ManejoQRSimple, NovuChat (n8n + Gemini), seguridad, FinOps |
+| Relacionados | [ADR-001](../arquitectura/ADR-001-implementacion-menor-costo.md) (superado), [ADR-002](../arquitectura/ADR-002-nucleo-gibbon.md), ManejoQRSimple, NovuChat (n8n + Gemini), seguridad, FinOps |
 | Estructura | **Parte 1**: informe técnico (para Andres). **Parte 2**: informe administrativo (para la dirección de CEAMI, se puede entregar por separado). |
 
 ---

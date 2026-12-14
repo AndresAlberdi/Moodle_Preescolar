@@ -1,6 +1,8 @@
 # Guía 01: Puesta en marcha de la instancia piloto CEAMI
 
-Referencia de decisiones: [ADR-001](../arquitectura/ADR-001-implementacion-menor-costo.md).
+Referencia de decisiones: [ADR-001](../arquitectura/ADR-001-implementacion-menor-costo.md) (**superado**) y [ADR-002](../arquitectura/ADR-002-nucleo-gibbon.md).
+
+> **⚠️ Vigencia parcial (2026-12-13).** El núcleo es **Gibbon**, no Moodle. Las **Fases 0 y 1** (cuentas, OCI, Cloudflare, red, instancia A1, endurecimiento) siguen aplicando. La **Fase 2** (plataforma Moodle) y las partes Moodle de las Fases 3 a 5 **no aplican**; se reemplazarán por una guía Gibbon una vez aprobada su arquitectura.
 
 **Convenciones**
 - 🔐 **Paso crítico / irreversible**: detenerse, verificar y confirmar antes de continuar.

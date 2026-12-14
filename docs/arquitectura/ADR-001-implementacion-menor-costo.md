@@ -2,12 +2,14 @@
 
 | Campo | Valor |
 |---|---|
-| Estado | Propuesto (pendiente de aprobación de Andres) |
+| Estado | **Superado** por [ADR-002](ADR-002-nucleo-gibbon.md) el 2026-12-13 (la aplicación núcleo pasa a ser Gibbon; Moodle queda para una etapa posterior) |
 | Fecha | 2026-12-11 |
 | Alcance | Primera instancia, cliente piloto CEAMI (titular de cuentas: `ceami.bo@gmail.com`) |
 | Relacionados | ManejoQRSimple, NovuChat (n8n + Gemini), seguridad, FinOps |
 
 ---
+
+> **⚠️ Documento superado (2026-12-13).** Por decisión de Andres, la plataforma **no** se implementa sobre Moodle: el núcleo es **Gibbon** ([ADR-002](ADR-002-nucleo-gibbon.md)). Este ADR se conserva como antecedente. Siguen siendo referencia válida, sujeta a revalidación en la arquitectura Gibbon: §3 (free tiers verificados), la elección de OCI Always Free A1, Cloudflare Free + Tunnel, OCI Email Delivery y la estrategia de respaldos. Lo específico de Moodle (PHP 8.3 + PostgreSQL 17 para Moodle, `paygw_bank`/`paygw_qrsimple`, Moodle App) aplica solo si se activa la etapa de escalamiento a Moodle.
 
 ## 1. Resumen ejecutivo
 
